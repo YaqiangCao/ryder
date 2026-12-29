@@ -1,10 +1,10 @@
 {
   "repo": "YaqiangCao/ryder",
-  "count": 1794,
-  "uniques": 1206,
-  "last_14_days_count": 292,
-  "last_14_days_uniques": 128,
-  "last_updated": "2026-12-28T19:02:45.938946Z",
+  "count": 1801,
+  "uniques": 1211,
+  "last_14_days_count": 248,
+  "last_14_days_uniques": 123,
+  "last_updated": "2026-12-29T16:32:34.140248Z",
   "clones": [
     {
       "timestamp": "2026-06-24T00:00:00Z",
@@ -940,6 +940,11 @@
       "timestamp": "2026-12-27T00:00:00Z",
       "count": 27,
       "uniques": 12
+    },
+    {
+      "timestamp": "2026-12-28T00:00:00Z",
+      "count": 7,
+      "uniques": 5
     }
   ]
 }
